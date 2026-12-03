@@ -18,7 +18,7 @@ configs:
 ---
 # Survey Question Bank by Usertick
 
-4,740 survey questions in 359 topics across 15 sectors, from the question bank at [usertick.com/en/survey-questions](https://usertick.com/en/survey-questions). Each row is one question with its answer type, its scale or choices, and the page it comes from.
+5,047 survey questions in 382 topics across 15 sectors, from the question bank at [usertick.com/en/survey-questions](https://usertick.com/en/survey-questions). Each row is one question with its answer type, its scale or choices, and the page it comes from.
 
 Usertick is a survey and feedback platform. On usertick.com, each topic's page also explains when to ask each question and what its answers tell you.
 
@@ -48,24 +48,24 @@ Usertick is a survey and feedback platform. On usertick.com, each topic's page a
 
 | Type | Questions | The person answering |
 | --- | --- | --- |
-| `multiple_choice` | 827 | Picks a choice (several when `multiple` is true) |
-| `text` | 648 | Writes an answer |
-| `boolean` | 629 | Answers yes or no |
-| `rating` | 357 | Gives a rating out of `scale` |
-| `big_scale` | 336 | Picks a number from `min` to `max` |
-| `dropdown` | 306 | Picks from a list (several when `multiple` is true) |
-| `ces` | 240 | Rates how easy something was, 1 to `scale` |
-| `ruler` | 236 | Marks a point from `min` to `max` |
-| `matrix` | 215 | Rates each of `rows` on the same `columns` |
+| `multiple_choice` | 990 | Picks a choice (several when `multiple` is true) |
+| `text` | 694 | Writes an answer |
+| `boolean` | 638 | Answers yes or no |
+| `rating` | 376 | Gives a rating out of `scale` |
+| `big_scale` | 345 | Picks a number from `min` to `max` |
+| `dropdown` | 309 | Picks from a list (several when `multiple` is true) |
+| `ces` | 241 | Rates how easy something was, 1 to `scale` |
+| `ruler` | 237 | Marks a point from `min` to `max` |
+| `matrix` | 232 | Rates each of `rows` on the same `columns` |
 | `number` | 180 | Types a number from `min` to `max` |
-| `emoji` | 134 | Picks a face, labeled by `options` |
-| `this_or_that` | 133 | Picks one side of each of `pairs` |
-| `ranking` | 120 | Puts `options` in order |
+| `this_or_that` | 146 | Picks one side of each of `pairs` |
+| `emoji` | 136 | Picks a face, labeled by `options` |
+| `ranking` | 127 | Puts `options` in order |
+| `slider` | 93 | Moves a slider from `min` to `max` |
 | `date` | 91 | Picks a date |
-| `slider` | 87 | Moves a slider from `min` to `max` |
+| `allocation` | 55 | Splits a total across `options` |
 | `file_upload` | 51 | Attaches a file |
-| `allocation` | 49 | Splits a total across `options` |
-| `nps` | 37 | Picks 0 to 10 for how likely they are to recommend |
+| `nps` | 42 | Picks 0 to 10 for how likely they are to recommend |
 | `screenshot` | 36 | Attaches a screenshot |
 | `dial` | 28 | Turns a dial to a value |
 
@@ -73,21 +73,21 @@ Usertick is a survey and feedback platform. On usertick.com, each topic's page a
 
 | Sector | Questions |
 | --- | --- |
-| general | 405 |
-| saas | 403 |
-| ecommerce | 372 |
+| general | 520 |
+| saas | 417 |
+| ecommerce | 385 |
 | finance | 352 |
-| hr | 326 |
+| hr | 340 |
+| education | 335 |
+| healthcare | 333 |
+| hospitality | 332 |
 | travel | 325 |
-| education | 321 |
-| healthcare | 319 |
-| hospitality | 304 |
-| events | 290 |
+| events | 317 |
+| agency | 292 |
 | mobile | 288 |
+| nonprofit | 274 |
 | realestate | 270 |
-| agency | 266 |
-| media | 253 |
-| nonprofit | 246 |
+| media | 267 |
 
 ## License and attribution
 
