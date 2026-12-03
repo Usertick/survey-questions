@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this dataset, cite it as below."
+title: "Survey Question Bank by Usertick"
+type: dataset
+authors:
+- name: "Usertick"
+url: "https://usertick.com/en/survey-questions"
+repository-code: "https://github.com/Usertick/survey-questions"
+license: CC-BY-4.0
